@@ -1,0 +1,25 @@
+{
+  "windows": {
+    "version": "2.0.48",
+    "tag": "v2.0.48",
+    "file": "WiKey_v2.0.48.zip",
+    "url": "https://github.com/luxiaoguan-ui/Wikey-Release/releases/download/v2.0.48/WiKey_v2.0.48.zip",
+    "published_at": "2026-12-03T09:30:52Z"
+  },
+  "linux-mint": {
+    "version": "2.1.4",
+    "tag": "linux-mint-v2.1.4",
+    "file": "WiKey_v2.1.4_linux_mint-x64_20261224_1643.zip",
+    "url": "https://github.com/luxiaoguan-ui/Wikey-Release/releases/download/linux-mint-v2.1.4/WiKey_v2.1.4_linux_mint-x64_20261224_1643.zip",
+    "sha256": "d84dbd8e84dfcd8466ade60cb984f59af8374f8fe51520c5c031b104bdda86ab",
+    "published_at": "2026-12-24T09:14:20Z"
+  },
+  "linux-debian": {
+    "version": "2.1.5",
+    "tag": "linux-v2.1.5",
+    "file": "WiKey_v2.1.5_linux_debian12-x64_20261227_184637.zip",
+    "url": "https://github.com/luxiaoguan-ui/Wikey-Release/releases/download/linux-v2.1.5/WiKey_v2.1.5_linux_debian12-x64_20261227_184637.zip",
+    "sha256": "843841c6586b73353d13a522e75eac375917591d0303b547f5c0f90f4026f7b0",
+    "published_at": "2026-12-27T11:35:30Z"
+  }
+}
